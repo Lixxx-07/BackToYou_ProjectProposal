@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "592877980443",
+    "project_id": "backtoyou-projectproposal",
+    "storage_bucket": "backtoyou-projectproposal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:592877980443:android:e6d50423fffc16e62f21be",
+        "android_client_info": {
+          "package_name": "com.example.backtoyou_projectproposal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBljOTzLcdglj-ZsLpRzZ11l7O8UthMcIE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

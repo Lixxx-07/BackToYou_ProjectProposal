@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_red">#C62828</color>
+    <color name="brand_red_highlight">#FF5252</color>
+
+    <color name="bg_screen">#000000</color>
+    <color name="bg_card">#D9141414</color>
+    <color name="bg_pill">#D9161616</color>
+    <color name="border_subtle">#2EFFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="icon_inactive">#9E9E9E</color>
+</resources>
